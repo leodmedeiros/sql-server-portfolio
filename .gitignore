@@ -1,0 +1,41 @@
+# Credentials and personal configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+service-account*.json
+secrets/
+.secrets/
+.claude/settings.local.json
+.codex/auth.json
+# Private inputs and local outputs
+data/private/
+data/raw/
+exports/
+backups/
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.log
+*.tmp
+# Dependencies and generated files
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+coverage/
+# Local editor and OS state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
