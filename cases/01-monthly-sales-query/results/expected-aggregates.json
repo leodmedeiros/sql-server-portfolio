@@ -1,0 +1,22 @@
+{
+  "source": "Python specification oracle; not SQL Server execution",
+  "seed_rows": 1000000,
+  "month": "2025-07",
+  "aggregates": [
+    {
+      "channel": "Partner",
+      "paid_orders": 12786,
+      "net_sales_cents": 639835038
+    },
+    {
+      "channel": "Store",
+      "paid_orders": 12787,
+      "net_sales_cents": 639773496
+    },
+    {
+      "channel": "Web",
+      "paid_orders": 12787,
+      "net_sales_cents": 639909076
+    }
+  ]
+}

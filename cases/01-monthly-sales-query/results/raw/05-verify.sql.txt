@@ -1,0 +1,5 @@
+SalesChannel=Partner; PaidOrders=12786; NetSales=6398350.38
+SalesChannel=Store; PaidOrders=12787; NetSales=6397734.96
+SalesChannel=Web; PaidOrders=12787; NetSales=6399090.76
+Changed database context to 'PortfolioSalesLab'.
+PASS: seed count, aggregate equivalence, date boundaries, status and empty month.

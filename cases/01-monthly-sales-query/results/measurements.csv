@@ -1,0 +1,21 @@
+variant,run,logical_reads,cpu_ms,elapsed_ms,access_operator,rows_read,rows_returned,plan_file
+baseline_no_index,1,29523,110,126,Clustered Index Scan,1000000,3,plans/baseline_no_index.sqlplan
+range_no_index,1,29523,62,59,Clustered Index Scan,1000000,3,plans/range_no_index.sqlplan
+baseline_no_index,2,29523,125,127,Clustered Index Scan,1000000,3,plans/baseline_no_index.sqlplan
+range_no_index,2,29523,47,59,Clustered Index Scan,1000000,3,plans/range_no_index.sqlplan
+baseline_no_index,3,29523,110,125,Clustered Index Scan,1000000,3,plans/baseline_no_index.sqlplan
+range_no_index,3,29523,46,59,Clustered Index Scan,1000000,3,plans/range_no_index.sqlplan
+baseline_no_index,4,29523,110,122,Clustered Index Scan,1000000,3,plans/baseline_no_index.sqlplan
+range_no_index,4,29523,47,59,Clustered Index Scan,1000000,3,plans/range_no_index.sqlplan
+baseline_no_index,5,29523,109,125,Clustered Index Scan,1000000,3,plans/baseline_no_index.sqlplan
+range_no_index,5,29523,31,60,Clustered Index Scan,1000000,3,plans/range_no_index.sqlplan
+baseline_with_index,1,4343,94,110,Index Scan,1000000,3,plans/baseline_with_index.sqlplan
+range_with_index,1,188,0,10,Index Seek,42470,3,plans/range_with_index.sqlplan
+baseline_with_index,2,4343,93,110,Index Scan,1000000,3,plans/baseline_with_index.sqlplan
+range_with_index,2,188,16,9,Index Seek,42470,3,plans/range_with_index.sqlplan
+baseline_with_index,3,4343,109,109,Index Scan,1000000,3,plans/baseline_with_index.sqlplan
+range_with_index,3,188,16,10,Index Seek,42470,3,plans/range_with_index.sqlplan
+baseline_with_index,4,4343,78,109,Index Scan,1000000,3,plans/baseline_with_index.sqlplan
+range_with_index,4,188,0,9,Index Seek,42470,3,plans/range_with_index.sqlplan
+baseline_with_index,5,4343,94,109,Index Scan,1000000,3,plans/baseline_with_index.sqlplan
+range_with_index,5,188,15,10,Index Seek,42470,3,plans/range_with_index.sqlplan
